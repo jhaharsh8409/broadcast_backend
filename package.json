@@ -1,0 +1,19 @@
+{
+  "name": "broadcast-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Broadcast news streaming app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["news", "streaming", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
+
+
